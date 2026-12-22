@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap');
+.stApp{background:radial-gradient(900px 500px at 85% -10%,#12306b66,transparent),#050a18;font-family:'Sora',sans-serif}
+h1,h2,h3{font-family:'Sora',sans-serif;letter-spacing:-.02em}
+[data-testid="stSidebar"]{background:linear-gradient(180deg,#081127,#050a18);border-right:1px solid #22d3ee33}
+[data-testid="stSidebar"] label{padding:8px 10px;border-radius:10px;width:100%;transition:.2s}
+[data-testid="stSidebar"] label:hover{background:#22d3ee18}
+.top,.card,.hero,.sig{border:1px solid #38bdf833;background:linear-gradient(145deg,#13244acc,#0a1330cc);backdrop-filter:blur(12px);box-shadow:0 10px 30px #0006}
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 20px;border-radius:14px}
+.card{padding:18px;border-radius:18px;margin-bottom:12px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:#22d3ee;box-shadow:0 0 24px #22d3ee44}
+.card b{display:block;font-size:2rem;color:var(--c,#22d3ee);text-shadow:0 0 18px #22d3ee55}
+.card span{color:#9fb4d8}
+.hero{border-radius:24px;padding:36px;margin:14px 0;overflow:hidden;position:relative;min-height:240px}
+.hero h1{font-size:2.6rem;margin:0;max-width:560px}
+.hero p{color:#9fdcf5}
+.road{position:absolute;left:0;right:0;bottom:0;height:64px;background:#02050d;border-top:2px solid #22d3ee}
+.road:after{content:"";position:absolute;top:31px;width:100%;height:3px;background:repeating-linear-gradient(90deg,#facc15 0 30px,transparent 30px 60px)}
+.car{position:absolute;bottom:34px;width:58px;height:20px;border-radius:12px 18px 5px 5px;background:#22d3ee;box-shadow:0 0 22px #22d3ee;animation:drive 9s linear infinite;z-index:1}
+.car.b{bottom:8px;background:#a78bfa;box-shadow:0 0 22px #a78bfa;animation-duration:13s;animation-direction:reverse}
+@keyframes drive{from{left:-70px}to{left:100%}}
+.sig{border-radius:18px;padding:14px;text-align:center;margin-bottom:12px}
+.sig.on{border-color:#22d3ee;box-shadow:0 0 28px #22d3ee55}
+.pole{display:inline-block;background:#02040a;border-radius:30px;padding:10px;border:2px solid #26344f}
+.lamp{width:34px;height:34px;border-radius:50%;margin:6px;background:var(--l);opacity:.14;transition:.5s}
+.lamp.lit{opacity:1;box-shadow:0 0 24px 6px var(--l)}
+.stButton button{border-radius:12px;border:1px solid #22d3ee88;background:linear-gradient(90deg,#1d4ed8,#0891b2);color:white;transition:.2s}
+.stButton button:hover{box-shadow:0 0 20px #22d3ee88;color:white}
+@media (prefers-reduced-motion:reduce){.car{animation:none;left:60%}}
